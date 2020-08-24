@@ -24,4 +24,4 @@ Replace `GITHUB_USER` with username of your GitHub and `GITHUB_TOKEN` with the t
 This GitHub token should have `repo` and `read packages` permissions. If you have any doubt on creating token, read [this article]().
 
 Integration part is completed. Now it's time to use this feature in your app.
-Read our [tutorial document]() for this.
+Read our [tutorial document](https://github.com/mohitrajput987/analytics-sdk-android/wiki/Tutorials) for this.
