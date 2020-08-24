@@ -65,6 +65,6 @@ Since you need to pass a list of trackers, you can implement multiple trackers e
 
 That's it. You are ready to track events and properties as per the need of your project.
 
-We have prepared some examples for you in [GitHub Repository](https://github.com/mohitrajput987/analytics-sdk-android) and [Examples]()  document.
+We have prepared some examples for you in [GitHub Repository](https://github.com/mohitrajput987/analytics-sdk-android) and [Examples](https://github.com/mohitrajput987/analytics-sdk-android/wiki/Examples)  document.
 
 
