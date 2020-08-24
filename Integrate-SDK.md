@@ -1,4 +1,4 @@
-This SDK is published to GitHub Packages. If you know more about what is GitHub Packages, read [this article]().
+This SDK is published to GitHub Packages. If you know more about what is GitHub Packages, read [this article](https://dev.to/mohitrajput987/publish-android-library-using-github-packages-4lnf).
 
 To integrate this, add following dependency to app level `build.gradle` file:
 
